@@ -1,0 +1,25 @@
+body{
+    text-align: center;
+}
+p{
+    font-size: 25px;
+}
+#colorBox{
+    width: 300px;
+    height: 300px;
+    border: 2px solid black;
+    margin: 0 auto;
+}
+button{
+    display: block;
+    margin: 10px auto;
+    padding:10px;
+    font-size: 18px;
+    
+}
+#copy-code{
+    background-color: bisque;
+}
+#copy-code:hover{
+    background-color: rgb(155, 90, 9);
+}
